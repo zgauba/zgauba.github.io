@@ -6,7 +6,7 @@
 //   R4 personal page: no phone number, tel: or WhatsApp link — LinkedIn + email only
 //   R5 personal page: Segmint was an exit — no "acquired" within 200 characters of "Segmint"
 //   R6 personal page: already in Abu Dhabi — no "relocating" / "planning to move"
-//   R7 credit links go to https://zgauba.github.io/, never the /jubail/ redirect stub
+//   R7 credit links go to https://zeeshangauba.com/ (since 2026-11-30), never the /jubail/ redirect stub
 //   R8 Commons user-facing copy says "football", never "soccer"
 //   R9 (harness PR 4b) no fixed sleeps (waitForTimeout), skipped tests (.skip / .fixme) or retries on the lines a change
 //      ADDS (CLAUDE.md §14). The only rule that reads the diff, not the tree, so today's 34 sleeps pass until someone
@@ -103,7 +103,7 @@ export function check(files) {
     if (CREDIT(file)) {
       counts.credit++;
       for (const m of matches(/(?:zgauba\.github\.io\\?\/|(?:\.{1,2}\/)+|["'`(=]\s*\/)jubail(?![\w.-])/gi, text)) {
-        add('R7', file, lineOf(text, m.at), 'Credit links go to https://zgauba.github.io/ — /jubail/ is only a redirect stub.');
+        add('R7', file, lineOf(text, m.at), 'Credit links go to https://zeeshangauba.com/ — /jubail/ is only a redirect stub.');
       }
     }
     if (COPY(file)) {
