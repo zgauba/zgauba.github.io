@@ -79,6 +79,7 @@ test('R7: credit links to /jubail/ fail; links to the root and to /jubail-hallow
   }
   assert.deepEqual(rules(['jubail-halloween/index.html', '<a href="https://zgauba.github.io/jubail/">Z</a>']), ['R7']);
   assert.deepEqual(rules(['commons/assets/api.js', '<a href="https://zgauba.github.io/">Zeeshan</a> zgauba.github.io/jubail-halloween community: "jubail"']), []);
+  assert.deepEqual(rules(['jubail-halloween/index.html', '<a href="https://zeeshangauba.com/">Zeeshan</a>']), []);
 });
 
 test('R8: "soccer" in Commons copy fails; football and code comments outside copy pass', () => {
