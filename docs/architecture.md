@@ -17,8 +17,8 @@ SOURCE-OF-TRUTH POLICY:
 
 ## SECTION — PERSONAL PAGES (`/`, `/jubail/`)
 
-- [repo] Static HTML, no backend, no JS beyond none — no layers needed. Same page differing only in the middle section (see CLAUDE.md section rules).
-- [repo] `/jubail/` shows the final count (124 homes) — fixed in PR #5 (KG 5).
+- [repo] **Redirect stubs since 2026-11-30:** `/` and `/jubail/` forward to https://zeeshangauba.com/ (meta refresh; `/` also `location.replace`), `noindex`, canonical → zeeshangauba.com. The personal site lives in `zgauba/zeeshangauba.com` (Vercel). The old page is in git history. `/jubail/` is kept because the Jubail Island Halloween footer links to it.
+- [repo] (Historical) `/jubail/` showed the final count (124 homes) — PR #5 (KG 5).
 
 ## SECTION — HALLOWEEN SITE (`jubail-halloween/`) — legacy, live, season closed
 

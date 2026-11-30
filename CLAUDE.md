@@ -8,8 +8,8 @@ The GitHub Pages **user site** for `zgauba.github.io`:
 
 | Path | What | URL |
 |---|---|---|
-| `/` (`index.html`) | Zeeshan's personal networking page | zgauba.github.io |
-| `jubail/` | Redirect stub to `/` (keep it so shared links don't 404) | /jubail/ |
+| `/` (`index.html`) | Redirect stub to https://zeeshangauba.com/ (the personal site moved there 2026-11-30; the old page is in git history) | zgauba.github.io |
+| `jubail/` | Redirect stub to https://zeeshangauba.com/ (keep it: the Jubail Island Halloween footer links here) | /jubail/ |
 | `jubail-halloween/` | 2026 Halloween trick-or-treat site (legacy, live, season closed) | /jubail-halloween/ |
 | `404.html` | Not-found page; also forwards old `/commons/…` links to commons.ae | any missing path |
 
@@ -33,7 +33,7 @@ Backend for the Halloween site: Supabase project "SignalPost" (`hrdmhifeynnokzjq
 
 ## Section rules
 
-**Personal page (`index.html`):** one networking page. No phone number anywhere, ever — LinkedIn + email only. Brand: dark cover #0A0E1A + light interior #F7F9FC, Manrope, cyan #22D3EE on dark / teal #0E7490 on light, lockups in `assets/`. Segmint = "exit", never "acquired by". CI `repo-rules` enforces the phone / Segmint / relocating rules.
+**Personal page:** moved to zeeshangauba.com (repo `zgauba/zeeshangauba.com`) on 2026-11-30; `index.html` and `jubail/` are redirect stubs. Rules below still apply to anything top-level here: No phone number anywhere, ever — LinkedIn + email only. Brand: dark cover #0A0E1A + light interior #F7F9FC, Manrope, cyan #22D3EE on dark / teal #0E7490 on light, lockups in `assets/`. Segmint = "exit", never "acquired by". CI `repo-rules` enforces the phone / Segmint / relocating rules.
 
 **Halloween site (`jubail-halloween/`):** legacy but live; vanilla JS, string concat (no template literals), no build. Pin encoding is orthogonal: fill = availability, ring = entrance, glyph = treats type. Copy says "out of treats". To be retired into Commons before launch (plan in zgauba/commons `docs/plans/ROADMAP.md`) — no structural investment here.
 
